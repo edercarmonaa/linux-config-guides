@@ -10,7 +10,7 @@ sudo comando
 
 En estos casos es necesario acceder inicialmente como `root`, instalar el paquete `sudo`, agregar el usuario al grupo administrativo correspondiente y validar que la membresía se haya aplicado correctamente.
 
-**Objetivo:** instalar `sudo`, otorgar privilegios administrativos al usuario `edercarmona`, validar su pertenencia al grupo `sudo` y aplicar los cambios mediante un reinicio del sistema.
+**Objetivo:** instalar `sudo`, otorgar privilegios administrativos un usuario, validar su pertenencia al grupo `sudo` y aplicar los cambios mediante un reinicio del sistema.
 
 ---
 
