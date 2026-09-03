@@ -193,7 +193,7 @@ El número de GID puede variar dependiendo de la distribución.
 También puede comprobarse mediante:
 
 ```bash
-groups edercarmona
+groups usuario
 ```
 
 Una salida correcta será similar a:
@@ -222,7 +222,7 @@ reboot
 
 ---
 
-## Paso 9 — Iniciar sesión como `edercarmona`
+## Paso 9 — Iniciar sesión
 
 Después del reinicio, iniciar sesión utilizando:
 
@@ -246,7 +246,7 @@ Ejecutar:
 sudo whoami
 ```
 
-El sistema solicitará la contraseña del usuario `edercarmona`.
+El sistema solicitará la contraseña del usuario `usuario`.
 
 Resultado esperado:
 
@@ -281,7 +281,7 @@ Esto confirma que el usuario puede ejecutar comandos administrativos mediante `s
 
 ## Prueba final
 
-Realizar una actualización de repositorios utilizando ahora el usuario `edercarmona`:
+Realizar una actualización de repositorios utilizando ahora el usuario `usuario`:
 
 ```bash
 sudo apt update
@@ -317,7 +317,7 @@ groups usuario
 reboot
 ```
 
-Después del reinicio, iniciar sesión como `edercarmona` y comprobar:
+Después del reinicio, iniciar sesión y comprobar:
 
 ```bash
 sudo whoami
