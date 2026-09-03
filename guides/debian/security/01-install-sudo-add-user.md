@@ -524,4 +524,4 @@ debe devolver:
 root
 ```
 
-Con esto, el usuario `edercarmona` queda habilitado para realizar tareas administrativas sin necesidad de trabajar permanentemente como `root`.
+Con esto, el usuario  queda habilitado para realizar tareas administrativas sin necesidad de trabajar permanentemente como `root`.
