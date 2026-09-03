@@ -28,6 +28,8 @@ linux-config-guides/
 ├─ guides/
 │  ├─ rhel/
 │  │  ├─ network/
+│  ├─ Debian/
+│  │  ├─ sudo/
 │  ├─ ubuntu/
 └─ assets/
    └─ images/
