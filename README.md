@@ -39,6 +39,8 @@ Documentación relacionada con la administración y configuración de sistemas b
 |---|---|---|
 | 01 | [NetworkManager: configuración persistente de interfaces con nmcli](guides/rhel/network/01-networkmanager-nmcli-persistent-nic.md) | Activación y configuración de interfaces de red mediante NetworkManager y `nmcli`, asegurando la persistencia de la configuración. |
 
+
+
 ### Debian
 
 Procedimientos de administración, seguridad y configuración para sistemas Debian.
@@ -52,7 +54,11 @@ Procedimientos de administración, seguridad y configuración para sistemas Debi
 
 ### Ubuntu
 
-Sección destinada a futuras guías de configuración, administración y diagnóstico de sistemas Ubuntu.
+### System Administration
+
+| ID | Guía | Descripción |
+|---|---|---|
+| 01 | [Inventario técnico de infraestructura Linux: diagnóstico de servidores y virtualización](guides/system/01-guia-tecnica-inventario-infraestructura-linux.md) | Identificación de las características del equipo y recopilación de información del sistema desde la línea de comandos. |
 
 ---
 
