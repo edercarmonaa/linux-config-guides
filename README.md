@@ -58,7 +58,7 @@ Procedimientos de administración, seguridad y configuración para sistemas Debi
 
 | ID | Guía | Descripción |
 |---|---|---|
-| 01 | [Inventario técnico de infraestructura Linux: diagnóstico de servidores y virtualización](guides/system/01-guia-tecnica-inventario-infraestructura-linux.md) | Identificación de las características del equipo y recopilación de información del sistema desde la línea de comandos. |
+| 01 | [Inventario técnico de infraestructura Linux: diagnóstico de servidores y virtualización](guides/system/ubuntu/01-guia-tecnica-inventario-infraestructura-linux.md) | Identificación de las características del equipo y recopilación de información del sistema desde la línea de comandos. |
 
 ---
 
